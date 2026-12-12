@@ -13,4 +13,4 @@ comments: true
 Got an issue? Want to consult or work with us? Drop us a line. 
 We offer a free consultation, all you need to do is ask :)
 
-<iframe src="https://hassan.com.bd/contact/" width="100%" height="350" scrolling="auto" title="contact" style="border:0" allowfullscreen ></iframe>
+<iframe src="https://hassan.bd/contact/" width="100%" height="350" scrolling="auto" title="contact" style="border:0" allowfullscreen ></iframe>
