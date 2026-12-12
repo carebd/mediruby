@@ -3,7 +3,7 @@ name: "Hassan and Associates"
 description: "A Blog site for income tax, company law and business services"
 meta_description: " A Blog site for income tax, company law and business services."
 logo: 'assets/images/001.png'
-favicon: 'https://blog.hassan.com.bd/assets/images/logo.png'
+favicon: 'https://blog.hassan.bd/assets/images/logo.png'
 baseurl: 
 google_analytics: 'UA-66934702-25'
 disqus: 'hassanandassociates'
@@ -15,8 +15,8 @@ authors:
     name: SHA
     display_name: SHA
     gravatar: fbd2c09bdf675f159860948be374de71
-    email: me@taxadvior.com.bd
-    web: https://taxadvisor.com.bd
+    email: me@taxadvior.bd
+    web: https://taxadvisor.bd
     twitter: https://twitter.com/hasanassociates
     description: 
   
